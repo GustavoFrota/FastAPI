@@ -18,3 +18,10 @@ def usuarios():
         {'id': 1, 'nome': 'João'},
         {'id': 2, 'nome': 'Maria'}
     ]
+
+@app.get('/usuarios/{usuario_id}')
+def buscar_usuario(usuario_id: int):
+    return {'Mensagem': 'Usuário encontrado!',
+            'id': usuario_id,
+            'nome': 'João'
+            }
