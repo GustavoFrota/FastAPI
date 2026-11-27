@@ -25,3 +25,11 @@ def buscar_usuario(usuario_id: int):
             'id': usuario_id,
             'nome': 'João'
             }
+
+@app.post('/usuarios')
+def criar_usuario(id: int, nome: str):
+    return {
+        'mensagem': 'Usuário criado com sucesso!',
+        'id': id,
+        'nome': nome
+    }
