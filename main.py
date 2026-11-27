@@ -11,3 +11,10 @@ def inicio():
 @app.get('/sobre')
 def sobre():
     return{'Projeto': 'Minha primeira API'}
+
+@app.get('/usuarios')
+def usuarios():
+    return[
+        {'id': 1, 'nome': 'João'},
+        {'id': 2, 'nome': 'Maria'}
+    ]
