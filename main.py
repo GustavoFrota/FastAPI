@@ -12,19 +12,16 @@ def inicio():
 def sobre():
     return{'Projeto': 'Minha primeira API'}
 
-@app.get('/usuarios')
-def usuarios():
-    return[
-        {'id': 1, 'nome': 'João'},
-        {'id': 2, 'nome': 'Maria'}
-    ]
+usuarios = [
+    {'id': 1, 'Nome': 'João'},
+    {'id': 2, 'Nome': 'Maria'}
+]
 
 @app.get('/usuarios/{usuario_id}')
 def buscar_usuario(usuario_id: int):
-    return {'Mensagem': 'Usuário encontrado!',
-            'id': usuario_id,
-            'nome': 'João'
-            }
+    return usuarios[usuario_id]
+
+
 
 @app.post('/usuarios')
 def criar_usuario(id: int, nome: str):
